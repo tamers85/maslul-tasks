@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#153f3d">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="מסלול">
+  <meta name="description" content="מרחב אישי לניהול פעילויות ומשימות. שמירה מקומית, ארכיון וגיבוי.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; frame-src 'none'">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" href="./icons/icon-180.png">
+  <link rel="icon" href="./icons/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <title>מסלול · המשימות שלי</title>
+</head>
+<body>
+  <a class="skip-link" href="#main">דלג לתוכן</a>
+  <header class="topbar">
+    <a class="brand" href="#tasks" aria-label="מסלול — המשימות שלי"><span class="brand-mark" aria-hidden="true">מ</span><span>מסלול<small>מרחב העבודה האישי שלך</small></span></a>
+    <span class="local-badge"><span aria-hidden="true">◈</span> נשמר במכשיר</span>
+  </header>
+  <main id="main" tabindex="-1"><div class="loading"><span class="brand-mark" aria-hidden="true">מ</span><p>פותח את מרחב העבודה שלך…</p></div></main>
+  <nav id="navigation" class="bottom-nav" aria-label="ניווט ראשי"></nav>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <dialog id="task-dialog" class="sheet"><div id="task-dialog-content"></div></dialog>
+  <dialog id="detail-dialog" class="sheet"><div id="detail-dialog-content"></div></dialog>
+  <dialog id="confirm-dialog" class="confirm-dialog"><div id="confirm-dialog-content"></div></dialog>
+  <noscript><p>יש להפעיל JavaScript כדי להשתמש במערכת. הנתונים יישמרו במכשיר בלבד.</p></noscript>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
